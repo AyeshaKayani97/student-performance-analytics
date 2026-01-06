@@ -12,7 +12,7 @@ def identify_weak_modules(student_marks, threshold):
     weak_modules = []  
 
     for i in range(len(student_marks)):  
-        if student_marks[i] < threshold: 
+        if student_marks[i] <= threshold: 
             weak_modules.append(i) 
         else:
             continue  
